@@ -10,3 +10,12 @@
 - https://wineak.github.io/tampermonkey/ssk/projects-click-top-scroll.tampermonkey.user.js
 - https://wineak.github.io/tampermonkey/ssk/salse-amount.tampermonkey.user.js
 - https://wineak.github.io/tampermonkey/works/custom-script-prompt.tampermonkey.user.js
+
+## テスト
+
+Node.js（`^22.22.2`、`^24.15.0`、または `>=26`）が必要です。
+
+```sh
+npm ci
+npm test
+```
