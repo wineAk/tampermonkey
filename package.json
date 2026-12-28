@@ -1,0 +1,11 @@
+{
+  "name": "tampermonkey",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "jquery": "^4.1.0",
+    "jsdom": "^31.3.0"
+  }
+}
